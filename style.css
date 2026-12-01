@@ -1,0 +1,176 @@
+
+body {
+    background-color: #fff7fa;
+    font-family: Arial, sans-serif;
+    color: #59434d;
+    margin: 0;
+}
+
+/* Navigation */
+.navbar {
+    background-color: #d979a1;
+    padding: 12px 0;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: white !important;
+}
+
+.nav-link {
+    color: white !important;
+    margin-left: 10px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #ffe1ec !important;
+    font-weight: bold;
+}
+
+/* Headings */
+h1, h2, h3, h4 {
+    color: #bd527e;
+}
+
+/* General buttons */
+.btn-primary {
+    background-color: #d979a1;
+    border-color: #d979a1;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #bd527e;
+    border-color: #bd527e;
+}
+
+/* Homepage */
+.welcome-section {
+    background-color: #ffeaf1;
+    padding: 70px 20px;
+}
+
+.welcome-section h1 {
+    color: #59434d;
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.welcome-section h1 span {
+    color: #bd527e;
+}
+
+.welcome-description {
+    line-height: 1.7;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+.welcome-box {
+    background-color: white;
+    border: 1px solid #f0c5d5;
+    border-radius: 12px;
+    padding: 35px 20px;
+}
+
+.pink-line {
+    background-color: #d979a1;
+    height: 3px;
+    width: 55px;
+    margin: 15px auto;
+}
+
+/* Project cards */
+.projects-section {
+    padding: 55px 0;
+}
+
+.project-card {
+    background-color: white;
+    border: 1px solid #f0c5d5;
+    border-radius: 12px;
+    padding: 25px;
+    height: 100%;
+    transition: 0.2s;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+}
+
+.project-number {
+    color: #d979a1;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.project-card p {
+    line-height: 1.6;
+}
+
+.project-link {
+    color: #bd527e;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.project-link:hover {
+    text-decoration: underline;
+}
+
+/* Club members */
+.member-card {
+    border: 1px solid #f0c5d5;
+    border-radius: 12px;
+    transition: 0.2s;
+}
+
+.member-card:hover {
+    transform: translateY(-4px);
+}
+
+/* Creator page */
+.creator-card {
+    max-width: 800px;
+    border: 1px solid #f0c5d5;
+    border-radius: 12px;
+}
+
+/* Element checker */
+.element-card {
+    max-width: 550px;
+    border-radius: 12px;
+    border: 1px solid #f0c5d5;
+}
+
+#result {
+    line-height: 1.7;
+}
+
+/* Footer */
+.footer {
+    background-color: #bd527e;
+    color: white;
+    padding: 25px 15px;
+    text-align: center;
+}
+
+.footer p {
+    margin: 5px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .welcome-section {
+        padding: 45px 15px;
+    }
+
+    .welcome-section h1 {
+        font-size: 32px;
+    }
+
+    .nav-link {
+        margin-left: 0;
+    }
+}
